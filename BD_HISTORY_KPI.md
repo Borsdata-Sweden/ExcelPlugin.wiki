@@ -8,10 +8,10 @@ KpiId|Kpi Id|yes|number|2
 ReportType|What report data is used for kpi calculation."year", "r12", "quarter"|yes|String|"year"
 PriceType|What stockprice is used for historical kpis.|yes|String |"mean"
 
-Here you can see all Historical Kpis that is avaible
+Here you can see all Historical Kpis that is avaible.  
 https://github.com/Borsdata-Sweden/API/wiki/KPI-History
 
-Sample
+## Sample
 ```
 =BD_HISTORY_KPI(97;2;"year";"mean")
 ```

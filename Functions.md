@@ -1,5 +1,3 @@
-## FUNCTIONS
-
 [`BD_INSTRUMENTS()`](#bd_instruments)   
 [`BD_STOCKPRICE(InstId; StartDate; EndDate)`](#bd_stockpriceinsid-startdate-enddate)   
 `BD_SCREENER_KPI(KpiId; CalcGroup; Calc; Standing)`   

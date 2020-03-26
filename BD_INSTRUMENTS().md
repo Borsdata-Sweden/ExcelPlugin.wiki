@@ -1,7 +1,4 @@
-## BD_INSTRUMENTS()
-Get list with all Instruments
-
-### Sample
+## Sample
 ```
 =BD_INSTRUMENTS()
 ```

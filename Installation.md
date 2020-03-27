@@ -25,8 +25,18 @@
 
 ![Addin Browse](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/AddinBrowse.png)
 
-![Select file](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/SelectFile.png)
+![Select file](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/SelectFile.png)  
+32bit => BorsdataExcelPlugin-packed  
+64bit => BorsdataExcelPlugin64-packed  
 
 ![addin ok](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/AddinOK.png)
 
 ![Install done](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/Ribbon.png)
+
+Next you need to enter your API KEY under SETTINGS.  
+Now installation is ready!   
+
+
+
+
+

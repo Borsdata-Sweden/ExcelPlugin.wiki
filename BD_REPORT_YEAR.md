@@ -9,7 +9,7 @@ Standing|Show table as flatt or standing. 0=default|no|number|0, 1
 Fixed|Return Fixed number of history data.|no|number|1 to 100
 
 
-# Sample
+### Sample
 ```
 =BD_REPORT_YEAR(3)
 ```

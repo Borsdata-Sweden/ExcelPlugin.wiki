@@ -19,29 +19,32 @@ You need to know if you have excel version 32bit or 64bit. How to check this is 
 
 
 # Installation Step by step
-Follow the steps to install the Borsdata Excel Plugin into Excel.   
-
-![Select File](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/File.png)  
-Open Excel and go to File.  
+Follow the steps to install the Borsdata Excel Plugin into Excel. 
+  
+1. Open Excel and go to File.   
+![Select File](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/File.png)    
+2. Option  
 ![Options](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/Options.png)  
-
+3. Add-Ins -> Go..   
 ![Addins Go](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/AddinsGo.png)  
-
+4. Browse...   
 ![Addin Browse](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/AddinBrowse.png)  
-
+5. Open the folder where you unzipped the Borsdata excel plugin.  
 ![Select file](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/SelectFile.png)    
-Open the folder where you unzipped the Borsdata excel plugin.  
 There is two files in the folder. Select the file that match you Excel version.  
 32bit => BorsdataExcelPlugin-packed  
 64bit => BorsdataExcelPlugin64-packed  
 
+6. Make sure Börsdata Excel is shown in Add-Ins avaible list.  
 ![addin ok](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/AddinOK.png)  
+Press Ok.  
 
+7. Now you should see the Börsdata Ribbon in Excel.   
 ![Install done](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/Ribbon.png)  
 
-Finally you need to enter your API KEY under SETTINGS.  
+8. Finally you need to enter your API KEY under SETTINGS.  
 
-### Now installation is ready!  
+9. Now installation is ready!   
 
 
 

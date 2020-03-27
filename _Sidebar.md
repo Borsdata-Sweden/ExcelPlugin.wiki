@@ -9,7 +9,8 @@
 [BD_REPORT_R12](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_REPORT_R12)
 [BD_REPORT_YEAR](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_REPORT_YEAR)
 [BD_HISTORY_KPI](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_HISTORY_KPI)
-[BD_SCREENER_KPI](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_SCREENER_KPI)
+[BD_SCREENER_KPI](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_SCREENER_KPI)  
+[Settings](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Settings)   
 
 
 

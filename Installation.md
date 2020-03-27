@@ -33,8 +33,12 @@
 
 ![Install done](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/Ribbon.png)
 
-Next you need to enter your API KEY under SETTINGS.  
-Now installation is ready!   
+Finally you need to enter your API KEY under SETTINGS.  
+
+### Now installation is ready!  
+
+
+
 
 
 

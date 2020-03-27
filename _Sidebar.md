@@ -1,5 +1,4 @@
 [Home](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki)  
-[Functions](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Functions)  
 [BD_INSTRUMENTS](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_INSTRUMENTS)
 [BD_KPI_SUMMARY](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_KPI_SUMMARY)
 [BD_STOCKPRICE](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_STOCKPRICE)

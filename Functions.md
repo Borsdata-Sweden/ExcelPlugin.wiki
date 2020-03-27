@@ -1,4 +1,5 @@
 [`BD_INSTRUMENTS()`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_INSTRUMENTS)  
+[`BD_KPI_SUMMARY(InstId; ReportType; Fixed)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_KPI_SUMMARY)  
 [`BD_STOCKPRICE(InstId; StartDate; EndDate)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_STOCKPRICE)  
 [`BD_STOCKPRICE_DATE(date)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_STOCKPRICE_DATE)  
 [`BD_STOCKPRICE_LAST()`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_STOCKPRICE_LAST)  
@@ -8,4 +9,6 @@
 [`BD_HISTORY_KPI(InstId; KpiId; ReportType; PriceType; Standing)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_HISTORY_KPI)  
 [`BD_SCREENER_KPI(KpiId; CalcGroup; Calc; Standing)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_SCREENER_KPI)  
 
-`BD_KPI_SUMMARY(InstId; ReportType; Fixed)`  
+
+
+ 

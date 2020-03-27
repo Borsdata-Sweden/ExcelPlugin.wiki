@@ -31,4 +31,7 @@ A1 and A2 is date.
 ```
 To get last date you can user formula  =TODAY()  or  =IDAG()
 
+> Note. As we only provide EndDay Stockprice the last price is normaly the previous day.  
+We update new stockprices when Market closes. If you update after 20:00 (Utc+1) you should get the last day.
+
 

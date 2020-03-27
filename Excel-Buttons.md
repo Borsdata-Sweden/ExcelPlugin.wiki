@@ -1,6 +1,6 @@
 ![excel buttons](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excelbuttons.png)
 
-# Refresh button
+# 1. Refresh button
 This button calls Api and reload all data on the active Spreadsheet.  
 If you have many functions this may take some time.  
 Refresh only reload Börsdata Functions. Any other Excel functions is not reloaded.If you have seveal Spreadsheet with Borsdata Functions, then you need to run Refresh on each Spreadsheet.  
@@ -8,7 +8,7 @@ Refresh only reload Börsdata Functions. Any other Excel functions is not reload
 If you want all full refresh of all functions in all Spreadsheet you can use the excel command CTRL+ALT+F9.  
 
 
-# Settings menu
+# 2. Settings menu
 
 ![Settings](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/Settings1.png)
 

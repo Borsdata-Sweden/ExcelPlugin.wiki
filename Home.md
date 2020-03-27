@@ -1,5 +1,6 @@
 ## Installation
 
+[Check installation page](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Installation)
 
 
 ## Functions 

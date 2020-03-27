@@ -5,7 +5,7 @@ Same data as you get from Borsdata Excel Export.
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----
 InstId|Instrument Id|yes|number|3
-ReportType| asd  |yes|string|0, 1
+ReportType|What report data is used for kpi calculation."year", "r12", "quarter"|yes|String|"year"
 Fixed|Return Fixed number of history data.|no|number|1 to 100
 
 ### Sample

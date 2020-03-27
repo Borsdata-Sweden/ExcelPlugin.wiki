@@ -1,0 +1,14 @@
+* [Home](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki)
+ * [Functions](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Functions)
+   * [BD_INSTRUMENTS](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_INSTRUMENTS)
+   * [BD_STOCKPRICE](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_STOCKPRICE)
+   * [BD_REPORT_QUARTER](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_REPORT_QUARTER)
+   * [BD_REPORT_R12](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_REPORT_R12)
+   * [BD_REPORT_YEAR](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_REPORT_YEAR)
+   * [BD_HISTORY_KPI](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_HISTORY_KPI)
+   * [BD_SCREENER_KPI](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_SCREENER_KPI)
+
+
+
+
+

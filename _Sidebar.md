@@ -1,4 +1,5 @@
 [Home](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki)  
+[Installation](https://github.com/Borsdata-Sweden/ExcelPlugin/Installation)  
 [BD_INSTRUMENTS](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_INSTRUMENTS)
 [BD_KPI_SUMMARY](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_KPI_SUMMARY)
 [BD_STOCKPRICE](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_STOCKPRICE)
@@ -9,10 +10,6 @@
 [BD_REPORT_YEAR](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_REPORT_YEAR)
 [BD_HISTORY_KPI](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_HISTORY_KPI)
 [BD_SCREENER_KPI](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_SCREENER_KPI)
-
-
-
-
 
 
 

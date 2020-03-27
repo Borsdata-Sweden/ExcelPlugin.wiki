@@ -1,1 +1,18 @@
-Welcome to the ExcelPlugin wiki!
+## Installation
+
+
+
+## Functions 
+
+[`BD_INSTRUMENTS()`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_INSTRUMENTS)  
+[`BD_KPI_SUMMARY(InstId; ReportType; Fixed)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_KPI_SUMMARY)  
+[`BD_STOCKPRICE(InstId; StartDate; EndDate)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_STOCKPRICE)  
+[`BD_STOCKPRICE_DATE(date)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_STOCKPRICE_DATE)  
+[`BD_STOCKPRICE_LAST()`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_STOCKPRICE_LAST)  
+[`BD_REPORT_YEAR(InstId; Standing; Fixed)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_REPORT_YEAR)  
+[`BD_REPORT_R12(InstId; Standing; Fixed)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_REPORT_R12)  
+[`BD_REPORT_QUARTER(InstId; Standing; Fixed)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_REPORT_QUARTER)  
+[`BD_HISTORY_KPI(InstId; KpiId; ReportType; PriceType; Standing)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_HISTORY_KPI)  
+[`BD_SCREENER_KPI(KpiId; CalcGroup; Calc; Standing)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_SCREENER_KPI)  
+
+

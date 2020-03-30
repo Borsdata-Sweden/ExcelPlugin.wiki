@@ -17,7 +17,7 @@ You need to know if you have excel version 32bit or 64bit. How to check this is 
 
 ![Check bit 32 64](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/CheckBitVersion1.png)
 
-> In Excel 2010 you go to "HELP" -> Version (32-bit or 64-bit)
+> In Excel 2010 you go to "File"-> "Help" -> Check Version (32-bit or 64-bit)
 
 # Installation Step by step
 Follow the steps to install the Borsdata Excel Plugin into Excel. 

@@ -41,7 +41,7 @@ There is two files in the folder. Select the file that match you Excel version.
 Press Ok.  
 
 7. Now you should see the Börsdata Ribbon in Excel.   
-![Ribbon](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/Ribbon.png)  
+![Ribbon](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/Ribbon2.png)  
 
 8. Finally you need to enter your API KEY under SETTINGS.  
 ![ApiKey](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/settingsKey.png)  

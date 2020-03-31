@@ -31,6 +31,10 @@ We save a new logfile for every day.
 If you have error then check in last log file if you can see whats the problem.  
 If you cant fix the problem then email last logfile to Börsdata for support.  
 
+# 3- Help 
+Open webrowser to Github help page
+
+
 
 
 

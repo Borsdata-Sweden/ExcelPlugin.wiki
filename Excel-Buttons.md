@@ -1,4 +1,4 @@
-![excel buttons](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excelbuttons.png)
+![excel buttons](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excelbuttons2.png)
 
 # 1. Refresh button
 This button calls Api and reload all data on the active Spreadsheet.  

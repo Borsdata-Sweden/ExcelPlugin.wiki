@@ -48,6 +48,9 @@ Press Ok.
 
 9. Now installation is ready!   
 
+## Update to new version
+Download new zip from Github and replace your existing local files.  
+Restart Excel and you should have the new version automaticly loaded into excel.  
 
 
 

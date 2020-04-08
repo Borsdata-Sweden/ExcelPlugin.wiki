@@ -9,6 +9,8 @@ You need to know if you have excel version 32bit or 64bit. How to check this is 
 	5. Enter API Key in Borsdata Excel plugin  
 	6. Done
 
+Link to Movie!
+
 # Is my Excel 32bit or 64bit?
 
 	1. Open Excel and go to File (1) -> Account (2).

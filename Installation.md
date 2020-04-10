@@ -23,32 +23,38 @@ Link to Movie!
 
 # Installation Step by step
 Follow the steps to install the Borsdata Excel Plugin into Excel. 
-  
-1. Open Excel and go to File.   
+
+1. Download zip file from github.   
+![Download](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/githubzip.jpg)   
+
+> Chrome and Firefox can give a warning that file is not normaly used. Ignore this warning. Keep file.   
+![ChromeWarning](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/ChromeWarning.jpg)
+
+2. Open Excel and go to File.   
 ![Select File](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/File.png)    
-2. Option  
+3. Option  
 ![Options](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/Options.png)  
-3. Add-Ins -> Go..   
+4. Add-Ins -> Go..   
 ![Addins Go](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/AddinsGo.png)  
-4. Browse...   
+5. Browse...   
 ![Addin Browse](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/AddinBrowse.png)  
-5. Open the folder where you unzipped the Borsdata excel plugin.  
+6. Open the folder where you unzipped the Borsdata excel plugin.  
 ![Select file](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/SelectFile.png)    
 There is two files in the folder. Select the file that match you Excel version.  
 32bit => BorsdataExcelPlugin-packed  
 64bit => BorsdataExcelPlugin64-packed  
 
-6. Make sure Börsdata Excel is shown in Add-Ins avaible list.  
+7. Make sure Börsdata Excel is shown in Add-Ins avaible list.  
 ![addin ok](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/AddinOK.png)  
 Press Ok.  
 
-7. Now you should see the Börsdata Ribbon in Excel.   
+8. Now you should see the Börsdata Ribbon in Excel.   
 ![Ribbon](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/Ribbon2.png)  
 
-8. Finally you need to enter your API KEY under SETTINGS.  
+9. Finally you need to enter your API KEY under SETTINGS.  
 ![ApiKey](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/settingsKey.png)  
 
-9. Now installation is ready!   
+10. Now installation is ready!   
 
 ## Upgrade to new version of Excel Plugin
 Download new zip from Github and replace your existing local files.  

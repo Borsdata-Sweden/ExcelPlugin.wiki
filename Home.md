@@ -6,6 +6,7 @@
 ## Functions 
 
 [`BD_INSTRUMENTS()`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_INSTRUMENTS)  
+[`BD_INSTRUMENT_SEARCH()`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_INSTRUMENT_SEARCH)  
 [`BD_KPI_SUMMARY(InstId; ReportType; Fixed)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_KPI_SUMMARY)  
 [`BD_STOCKPRICE(InstId; StartDate; EndDate)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_STOCKPRICE)  
 [`BD_STOCKPRICE_DATE(date)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_STOCKPRICE_DATE)  

@@ -10,6 +10,8 @@ Calc|Internal name for calculation|yes|String |"latest"
 Standing|Show table as flatt or standing.1=default|no|number|0, 1
 RemoveRange|clear old data|no|string range|"A2:C100"
 
+[RemoveRange](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/RemoveRange)
+
 To find the correct KpiId, CalcGroup and Calc, you can go to screener and use the API Url.  
 https://github.com/Borsdata-Sweden/API/wiki/KPI-Screener
 

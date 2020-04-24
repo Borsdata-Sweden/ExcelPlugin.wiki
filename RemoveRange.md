@@ -12,3 +12,6 @@ This makes sure that old data is correctly deleted.
 ![RemoveRange](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/RemoveRange1.png)
 
 The selected area will be deleted before new data is added.
+
+[See Movie.](https://youtu.be/RhulKvgC7Hs)  
+(Starts 2min into)

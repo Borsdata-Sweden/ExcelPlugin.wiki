@@ -1,4 +1,4 @@
-## BD_KPI_SUMMARY(InstId; ReportType; Fixed)
+## BD_KPI_SUMMARY(InstId; ReportType; Fixed; RemoveRange)
 Return table of reportdata and Kpis.   
 Same data as you get from Borsdata Excel Export.  
 

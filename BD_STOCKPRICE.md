@@ -10,6 +10,8 @@ StartDate|Oldest date from now|no|String|"2018-01-01"
 EndDate|Closest date  from now|no|String|"2018-02-01"
 RemoveRange|clear old data|no|string range|"A2:C100"
 
+[RemoveRange](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/RemoveRange)
+
 ## Samples
 ```
 =BD_STOCKPRICE(97)  

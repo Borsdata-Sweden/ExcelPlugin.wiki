@@ -1,5 +1,10 @@
-# BD_STOCKPRICE_DATE(Date)
+# BD_STOCKPRICE_DATE(Date; RemoveRange)
 Return stockprice list of all instruments for one specific date.
+
+Syntax|Description|Required|Type|Sample
+-----|-----|-----|-----|-----
+Date|Get stockprice for date|yes|date|"2018-02-02"
+RemoveRange|clear old data|no|string range|"A2:C100"
 
 ## Sample
 ```

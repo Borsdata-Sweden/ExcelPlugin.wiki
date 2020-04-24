@@ -5,6 +5,7 @@ Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----
 search|name of instrument|yes|string|"abb"
 maxcount|return max hits. (default=1)|no|int|10
+RemoveRange|clear old data|no|string range|"A2:C100"
 
 ## Search order
 1. If name is full match with search. Then always first in hitlist.  

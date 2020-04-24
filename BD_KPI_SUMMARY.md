@@ -7,6 +7,7 @@ Syntax|Description|Required|Type|Sample
 InstId|Instrument Id|yes|number|3
 ReportType|What report data is used for kpi calculation."year", "r12", "quarter"|yes|String|"year"
 Fixed|Return Fixed number of history data.|no|number|1 to 100
+RemoveRange|clear old data|no|string range|"A2:C100"
 
 ### Sample
 ```

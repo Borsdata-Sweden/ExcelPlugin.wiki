@@ -1,5 +1,9 @@
-## BD_STOCKPRICE_LAST()
+## BD_STOCKPRICE_LAST(RemoveRange)
 Return stockprice list of the last added price for all instruments.
+
+Syntax|Description|Required|Type|Sample
+-----|-----|-----|-----|-----
+RemoveRange|clear old data|no|string range|"A2:C100"
 
 ## Samples
 ```

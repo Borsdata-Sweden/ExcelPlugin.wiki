@@ -1,4 +1,4 @@
-## BD_REPORT_R12(InstId; Standing; Fixed)
+## BD_REPORT_R12(InstId; Standing; Fixed; RemoveRange)
 Get Rolling 12month (R12) Report data.  
 This is reports with Period 1 to 4.  
 
@@ -7,6 +7,7 @@ Syntax|Description|Required|Type|Sample
 InstId|Instrument Id|yes|number|3
 Standing|Show table as flatt or standing.0=default|no|number|0, 1
 Fixed|Return Fixed number of history data.|no|number|1 to 100
+RemoveRange|clear old data|no|string range|"A2:C100"
 
 ### Sample
 ```

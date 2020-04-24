@@ -8,6 +8,7 @@ KpiId|Kpi Id|yes|number|2
 ReportType|What report data is used for kpi calculation."year", "r12", "quarter"|yes|String|"year"
 PriceType|What stockprice is used for historical kpis.|yes|String |"mean"
 Standing|Show table as flatt or standing. 0=default|no|number|0, 1
+RemoveRange|clear old data|no|string range|"A2:C100"
 
 Here you can see all Historical Kpis that is avaible.  
 https://github.com/Borsdata-Sweden/API/wiki/KPI-History

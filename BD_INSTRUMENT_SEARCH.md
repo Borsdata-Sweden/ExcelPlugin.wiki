@@ -7,6 +7,8 @@ search|name of instrument|yes|string|"abb"
 maxcount|return max hits. (default=1)|no|int|10
 RemoveRange|clear old data|no|string range|"A2:C100"
 
+[RemoveRange](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/RemoveRange)
+
 ## Search order
 1. If name is full match with search. Then always first in hitlist.  
 2. If name starts with search. Then add first in hitlist.  

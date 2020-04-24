@@ -1,4 +1,4 @@
-## BD_SCREENER_KPI(KpiId; CalcGroup; Calc; Standing)
+## BD_SCREENER_KPI(KpiId; CalcGroup; Calc; Standing; RemoveRange)
 
 Borsdata Screener return one kpi value for all instruments.  The Kpi Value is calculated with the lastest report and stockprice data.
 
@@ -8,6 +8,7 @@ KpiId|Kpi Id|yes|number|247
 CalcGroup|Internal name for calculation |yes|String|"last"
 Calc|Internal name for calculation|yes|String |"latest"
 Standing|Show table as flatt or standing.1=default|no|number|0, 1
+RemoveRange|clear old data|no|string range|"A2:C100"
 
 To find the correct KpiId, CalcGroup and Calc, you can go to screener and use the API Url.  
 https://github.com/Borsdata-Sweden/API/wiki/KPI-Screener

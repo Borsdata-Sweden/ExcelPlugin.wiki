@@ -1,4 +1,4 @@
-## BD_INSTRUMENT_SEARCH(search; maxcount)
+## BD_INSTRUMENT_SEARCH(search; maxcount; RemoveRange)
 Help function to search for Instrument and InstId 
 
 Syntax|Description|Required|Type|Sample

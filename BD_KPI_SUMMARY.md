@@ -9,6 +9,8 @@ ReportType|What report data is used for kpi calculation."year", "r12", "quarter"
 Fixed|Return Fixed number of history data.|no|number|1 to 100
 RemoveRange|clear old data|no|string range|"A2:C100"
 
+[RemoveRange](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/RemoveRange)
+
 ### Sample
 ```
 =BD_KPI_SUMMARY(3;"year")

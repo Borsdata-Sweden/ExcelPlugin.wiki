@@ -8,6 +8,7 @@ Standing|Show table as flatt or standing.0=default|no|number|0, 1
 Fixed|Return Fixed number of history data.|no|number|1 to 100
 RemoveRange|clear old data|no|string range|"A2:C100"
 
+[RemoveRange](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/RemoveRange)
 ### Sample
 ```
 =BD_REPORT_QUARTER(3)

@@ -1,5 +1,5 @@
 
-## BD_HISTORY_KPI(InstId; KpiId; ReportType; PriceType; Standing)
+## BD_HISTORY_KPI(InstId; KpiId; ReportType; PriceType; Standing; RemoveRange)
 
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----

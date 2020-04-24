@@ -1,4 +1,4 @@
-## BD_STOCKPRICE(InsId; StartDate; EndDate)  
+## BD_STOCKPRICE(InsId; StartDate; EndDate; RemoveRange)  
 
 Get all Stockprice history for one instrument.    
 You can add a time range.  
@@ -8,7 +8,7 @@ Syntax|Description|Required|Type|Sample
 InsId|Instrument ID|yes|number|97
 StartDate|Oldest date from now|no|String|"2018-01-01"
 EndDate|Closest date  from now|no|String|"2018-02-01"
-
+RemoveRange|clear old data|no|string range|"A2:C100"
 
 ## Samples
 ```

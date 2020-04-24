@@ -1,4 +1,4 @@
-## BD_REPORT_YEAR(InstId; Standing; Fixed)
+## BD_REPORT_YEAR(InstId; Standing; Fixed; RemoveRange)
 Get Yearly Report data.  
 This is reports with Period=5.
 
@@ -7,7 +7,7 @@ Syntax|Description|Required|Type|Sample
 InstId|Instrument Id|yes|number|3
 Standing|Show table as flatt or standing. 0=default|no|number|0, 1
 Fixed|Return Fixed number of history data.|no|number|1 to 100
-
+RemoveRange|clear old data|no|string range|"A2:C100"
 
 ### Sample
 ```

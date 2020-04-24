@@ -6,6 +6,8 @@ Syntax|Description|Required|Type|Sample
 Date|Get stockprice for date|yes|date|"2018-02-02"
 RemoveRange|clear old data|no|string range|"A2:C100"
 
+[RemoveRange](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/RemoveRange)
+
 ## Sample
 ```
 =BD_STOCKPRICE_DATE("2019-01-02")

@@ -2,14 +2,13 @@
 Borsdata Excel Plugin is a file you need to manualy install into Excel.  
 You need to know if you have excel version 32bit or 64bit. How to check this is shown below.  
  
-	1. If you dont have an Api Key you need to apply for one as PRO member of Börsdata. (Link)  
+	1. If you dont have an Api Key you need to apply for one as PRO member of Börsdata.  
 	2. Download Zip file from github and unpack to local folder  
-	3. Check if your Excel is installed as 32bit or 64bit. (Link)  
+	3. Check if your Excel is installed as 32bit or 64bit. 
 	4. Install plugin in Excel. (See "Step by Step" below) 
 	5. Enter API Key in Borsdata Excel plugin  
 	6. Done
 
-Link to Movie!
 
 # Is my Excel 32bit or 64bit?
 
@@ -29,6 +28,11 @@ Follow the steps to install the Borsdata Excel Plugin into Excel.
 
 > Chrome and Firefox can give a warning that file is not normaly used. Ignore this warning. Keep file.   
 ![ChromeWarning](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/ChromeWarning.jpg)
+
+When Zip file is downloaded you need to UnZip the Zip file into a new folder.  
+Right-click on the Zip file and select "Extract All".   
+[How to unzip](https://www.simplehow.tips/a/56/how-to-zip-and-unzip-files-in-windows10)  
+Now you have a new folder with two .xll files that can be used by Excel.  
 
 2. Open Excel and go to File.   
 ![Select File](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/File.png)    

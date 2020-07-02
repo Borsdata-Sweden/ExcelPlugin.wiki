@@ -29,33 +29,33 @@ Follow the steps to install the Borsdata Excel Plugin into Excel.
 > Chrome and Firefox can give a warning that file is not normaly used. Ignore this warning. Keep file.   
 ![ChromeWarning](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/ChromeWarning.jpg)
 
-When Zip file is downloaded you need to UnZip the Zip file into a new folder.  
+2. When Zip file is downloaded you need to UnZip the Zip file into a new folder.  
 Right-click on the Zip file and select "Extract All".   
 [How to unzip](https://www.simplehow.tips/a/56/how-to-zip-and-unzip-files-in-windows10)  
 Now you have a new folder with two .xll files that can be used by Excel.  
 
-2. Open Excel and go to File.   
+3. Open Excel and go to File.   
 ![Select File](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/File.png)    
-3. Option  
+4. Option  
 ![Options](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/Options.png)  
-4. Add-Ins -> Go..   
+5. Add-Ins -> Go..   
 ![Addins Go](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/AddinsGo.png)  
-5. Browse...   
+6. Browse...   
 ![Addin Browse](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/AddinBrowse.png)  
-6. Open the folder where you unzipped the Borsdata excel plugin.  
+7. Open the folder where you unzipped the Borsdata excel plugin. (See point 2)   
 ![Select file](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/SelectFile.png)    
 There is two files in the folder. Select the file that match you Excel version.  
 32bit => BorsdataExcelPlugin-packed  
 64bit => BorsdataExcelPlugin64-packed  
 
-7. Make sure Börsdata Excel is shown in Add-Ins avaible list.  
+8. Make sure Börsdata Excel is shown in Add-Ins avaible list.  
 ![addin ok](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/AddinOK.png)  
 Press Ok.  
 
-8. Now you should see the Börsdata Ribbon in Excel.   
+9. Now you should see the Börsdata Ribbon in Excel.   
 ![Ribbon](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/Ribbon2.png)  
 
-9. Finally you need to enter your API KEY under SETTINGS.  
+10. Finally you need to enter your API KEY under SETTINGS.  
 ![ApiKey](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/settingsKey.png)  
 
 10. Now installation is ready!   

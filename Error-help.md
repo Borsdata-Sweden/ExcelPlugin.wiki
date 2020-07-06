@@ -3,6 +3,11 @@
 Here is some common errors we found using the Excel Plugin.
 
 ## Excel Plugin installation error
+* Error message that file is corrupt.  
+This can happen if you select the .xll file directly inside the Zip file.  
+The .xll inside the Zip file is a compressed file and will not work.   
+You need to UnZip to a new folder and then select the .xll file.  
+
 * Did you pick the correct .xll version? 32bit or 64bit?  
 https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Installation#is-my-excel-32bit-or-64bit
 

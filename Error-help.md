@@ -5,7 +5,7 @@ Please check latest Logfile (link in Settingsmenu) to find more details about er
 
 
 ## Excel Plugin installation error
-* Error message that file is corrupt.  
+* Error message on startup excel, that file is corrupt.  
 This can happen if you select the .xll file directly inside the Zip file.  
 The .xll inside the Zip file is a compressed file and will not work.   
 You need to UnZip to a new folder and then select the .xll file.  

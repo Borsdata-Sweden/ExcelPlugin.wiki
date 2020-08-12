@@ -1,7 +1,8 @@
 # Error page
 
 Here is some common errors we found using the Excel Plugin.  
-Please check latest Logfile (link in Settingsmenu) to find more details about error.  
+Please check [Latest Logfile](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Excel-Buttons) (link in Settingsmenu) to find more details about error.   
+
 
 
 ## Excel Plugin installation error

@@ -13,7 +13,7 @@
 [BD_SCREENER_KPI](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_SCREENER_KPI)  
 [Excel-Buttons](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Excel-Buttons)   
 [Common Errors](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Error-help)   
-
+[Remove Range](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/RemoveRange)
 
 
 

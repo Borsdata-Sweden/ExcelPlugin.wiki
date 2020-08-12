@@ -8,7 +8,7 @@ This can happen if you select the .xll file directly inside the Zip file.
 The .xll inside the Zip file is a compressed file and will not work.   
 You need to UnZip to a new folder and then select the .xll file.  
 
-* Did you pick the correct .xll version? 32bit or 64bit?  
+* Did you pick the correct .xll version? Is your Excel 32bit or 64bit? (Not always same as windows version)  
 https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Installation#is-my-excel-32bit-or-64bit
 
 * Try install the latest .Net version. Excel Plugin need .Net to work.      

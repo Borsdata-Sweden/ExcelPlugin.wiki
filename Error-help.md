@@ -26,3 +26,16 @@ https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Installation#installation-st
 
 * Try reinstall Excel Plugin to a new folder on your computer.   
 
+## Excel shows error in Formula   
+* Please check latest Logfile (link in Settingsmenu) to find more details about error.    
+* Is API KEY valid? Double check APIKEY on Borsdata MyPage.  
+
+* Can you call API? Maybe antivirus, firewall is blocking API call?
+Try past this into you webbrowser.   
+https://apiservice.borsdata.se/v1/instruments?authKey=APIKEY   
+Replace [APIKEY] with your key.    
+If you get back alot of json data {{}} then API Call is ok.
+If not then you need to find what is blocking.   
+
+ 
+

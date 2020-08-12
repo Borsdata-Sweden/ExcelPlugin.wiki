@@ -16,9 +16,11 @@ https://dotnet.microsoft.com/download/dotnet-framework
 
 ## Excel Plugin worked and then stopped working?
 * Check that Plugin has not been disabled.    
-* Try reinstall Excel Plugin to a new folder on your computer.
+
 
 Go to Add-Ins list and check that "Börsdata Excel" is checked.  
 https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Installation#installation-step-by-step  
 (Step 7)  
+
+* Try reinstall Excel Plugin to a new folder on your computer.   
 

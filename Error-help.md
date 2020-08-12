@@ -1,6 +1,8 @@
 # Error page
 
-Here is some common errors we found using the Excel Plugin.
+Here is some common errors we found using the Excel Plugin.  
+Please check Logfile (link in Settingsmenu) to find more details about error.  
+
 
 ## Excel Plugin installation error
 * Error message that file is corrupt.  

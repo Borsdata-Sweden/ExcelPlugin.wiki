@@ -13,7 +13,7 @@ You need to UnZip to a new folder and then select the .xll file.
 * Did you pick the correct .xll version? Is your Excel 32bit or 64bit? (Not always same as windows version)  
 https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Installation#is-my-excel-32bit-or-64bit
 
-* Try install the latest .Net version. Excel Plugin need .Net to work.      
+* Try install the latest .Net version. Excel Plugin need .Net to work.          
 https://dotnet.microsoft.com/download/dotnet-framework 
 
 ## Excel Plugin worked and then stopped working?
@@ -34,7 +34,7 @@ https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Installation#installation-st
 Try past this into you webbrowser.   
 https://apiservice.borsdata.se/v1/instruments?authKey=APIKEY   
 Replace [APIKEY] with your key.    
-If you get back alot of json data {{}} then API Call is ok.
+If you get back alot of json data {"instruments":[{"insId":2,"name":"AAK", }... then API Call is OK.   
 If not then you need to find what is blocking.   
 
  

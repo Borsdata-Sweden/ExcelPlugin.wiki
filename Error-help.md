@@ -36,7 +36,18 @@ Try past this into you webbrowser.
 https://apiservice.borsdata.se/v1/instruments?authKey=APIKEY   
 Replace [APIKEY] with your key.    
 If you get back alot of json data {"instruments":[{"insId":2,"name":"AAK", }... then API Call is OK.   
-If not then you need to find what is blocking.   
+If not then you need to find what is blocking.  
+
+
+# Excel frezze/hangs when loading API data. 
+This may be caused by a circular reference.  
+Two cells is updating and trigger API calls to loop forever.  
+https://www.ablebits.com/office-addins-blog/2015/12/15/circular-reference-excel/  
+
+Try check logfile and see if you find alot if API calls that is the same.  
+Probably there is hundreds of same calls if you have a circular reference. 
+This repeted function is a circular reference and you need to fix this.  
+
 
  
 

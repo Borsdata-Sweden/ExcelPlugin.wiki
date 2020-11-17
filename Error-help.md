@@ -39,7 +39,7 @@ If you get back alot of json data {"instruments":[{"insId":2,"name":"AAK", }... 
 If not then you need to find what is blocking.  
 
 
-# Excel frezze/hangs when loading API data. 
+## Excel frezze/hangs when loading API data. 
 This may be caused by a circular reference.  
 Two cells is updating and trigger API calls to loop forever.  
 https://www.ablebits.com/office-addins-blog/2015/12/15/circular-reference-excel/  

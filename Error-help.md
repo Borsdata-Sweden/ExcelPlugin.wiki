@@ -48,6 +48,8 @@ Try check logfile and see if you find alot if API calls that is the same.
 Probably there is hundreds of same calls if you have a circular reference. 
 This repeted function is a circular reference and you need to fix this.  
 
-
+## Now() hangs Excel?
+=Now() is a versile excel function that always trigger new calulation because of the time changes.  
+Use =Today() function instead to only get Date (without time).
  
 

@@ -1,13 +1,11 @@
-## BD_INSTRUMENT_SEARCH(search; maxcount; RemoveRange)
+## BD_INSTRUMENT_SEARCH(search; maxcount;)
 Help function to search for Instrument and InstId 
 
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----
 search|name of instrument|yes|string|"abb"
 maxcount|return max hits. (default=1)|no|int|10
-RemoveRange|clear old data|no|string range|"A2:C100"
 
-[RemoveRange](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/RemoveRange)
 
 ## Search order
 1. If name is full match with search. Then always first in hitlist.  

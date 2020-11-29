@@ -15,7 +15,7 @@ Please wait until all calls is ready.
 
 # 3. Refresh PivotTable
 This is only a extra button to easily reload data in all Pivot Tables.  
-This function actualy already exist in excel but now you dont need to change menys.    
+(This function actually already exist in excel under PivotTable menu)   
 
 
 # 4. Settings menu

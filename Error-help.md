@@ -18,14 +18,22 @@ https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Installation#is-my-excel-32b
 https://dotnet.microsoft.com/download/dotnet-framework 
 
 ## Excel Plugin worked and then stopped working?
+
 * Check that Plugin has not been disabled.    
-
-
 Go to Add-Ins list and check that "Börsdata Excel" is checked.  
 https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Installation#installation-step-by-step  
 (Step 7)  
 
+* Check if File OR Folder is Locked or Write protected. 
+Right click and select 'properties'.    
+If its Locked - then Excel can not load .xll file.    
+![Locked](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excelplugin-safe.jpg)
+
+
+
 * Try reinstall Excel Plugin to a new folder on your computer.   
+
+
 
 ## Excel shows error in Formula   
 * Please check latest Logfile (link in Settingsmenu) to find more details about error.    

@@ -18,16 +18,30 @@ https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Installation#is-my-excel-32b
 https://dotnet.microsoft.com/download/dotnet-framework 
 
 ## Excel Plugin worked and then stopped working?
+> After each point restart Excel to check if .xll file loads ok.  
+> Important to restart excel.  
 
 * Check that Plugin has not been disabled.    
 Go to Add-Ins list and check that "Börsdata Excel" is checked.  
 https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Installation#installation-step-by-step  
 (Step 7)  
 
-* Check if File OR Folder is Locked or Write protected. 
-Right click and select 'properties'.    
+* Check if File OR Folder is Locked or Write protected.   
+Right click on .xll file and select 'properties'.    
 If its Locked - then Excel can not load .xll file.    
 ![Locked](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excelplugin-safe.jpg)
+
+* Add the .xll file folder to 'Trusted Locations' in Excel.
+1. Excel Options (Alternativ)
+2. Securitycenter (Säkerhetscenter) -> `Settings for securitycenter`
+3. Trusted Locations-> `Add new Location`
+4. Browse.. -> Select the folder   
+Done 
+
+![Trust Location 1](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted1.png)
+![Trust Location 2](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted2.png)
+![Trust Location 3](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted3.png)
+
 
 
 

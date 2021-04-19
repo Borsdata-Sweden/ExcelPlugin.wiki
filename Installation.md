@@ -2,13 +2,13 @@
 Borsdata Excel Plugin is a file you need to manualy install into Excel.  
 You need to know if you have excel version 32bit or 64bit. How to check this is shown below.  
  
-	1. If you dont have an Api Key you need to apply for one as PRO member of Börsdata.  
-	2. Download Zip file from github and unpack to local folder. 
-	3. Check if your Excel is installed as 32bit or 64bit. 
-        4. Add the folder where you have the .xll file to 'Trusted Locations' in Excel.  (See "Step by Step" below) 
-	5. Install plugin in Excel. (See "Step by Step" below) 
-	6. Enter API Key in Borsdata Excel plugin  
-	7. Done
+1. If you dont have an Api Key you need to apply for one as PRO member of Börsdata.  
+2. Download Zip file from github and unpack to local folder. 
+3. Check if your Excel is installed as 32bit or 64bit. 
+4. Add the folder where you have the .xll file to 'Trusted Locations' in Excel.  (See "Step by Step" below) 
+5. Install plugin in Excel. (See "Step by Step" below) 
+6. Enter API Key in Borsdata Excel plugin  
+7. Done
 
 
 # Is my Excel 32bit or 64bit?
@@ -33,9 +33,9 @@ You need to tell Excel that the .xll folder is trusted before you install the .x
 4. Browse.. -> Select the folder   
 Done 
 
-![Trust Location 1](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted1.png)
-![Trust Location 2](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted2.png)
-![Trust Location 3](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted3.png)
+![Trust Location 1](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted1.png)   
+![Trust Location 2](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted2.png)   
+![Trust Location 3](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted3.png)   
 
 
 # Installation Step by step
@@ -52,36 +52,37 @@ Right-click on the Zip file and select "Extract All".
 [How to unzip](https://www.simplehow.tips/a/56/how-to-zip-and-unzip-files-in-windows10)  
 Now you have a new folder with two .xll files that can be used by Excel.  
 
-3. Open Excel and go to File.   
+3. Important! Add the folder where you have the .xll file to 'Trusted Locations' in Excel. (See "Step by Step")
+
+4. Open Excel and go to File.   
 ![Select File](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/File.png)    
-4. Option  
+5. Option  
 ![Options](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/Options.png)  
-5. Add-Ins -> Go..   
+6. Add-Ins -> Go..   
 ![Addins Go](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/AddinsGo.png)  
-6. Browse...   
+7. Browse...   
 ![Addin Browse](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/AddinBrowse.png)  
-7. Open the folder where you unzipped the Borsdata excel plugin. (See point 2)   
+8. Open the folder where you unzipped the Borsdata excel plugin. (See point 2)   
 ![Select file](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/SelectFile.png)    
 There is two files in the folder. Select the file that match you Excel version.  
 32bit => BorsdataExcelPlugin-packed  
 64bit => BorsdataExcelPlugin64-packed  
 
-8. Make sure Börsdata Excel is shown in Add-Ins avaible list.  
+9. Make sure Börsdata Excel is shown in Add-Ins avaible list.  
 ![addin ok](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/AddinOK.png)  
 Press Ok.  
 
-9. Now you should see the Börsdata Ribbon in Excel.   
+10. Now you should see the Börsdata Ribbon in Excel.   
 ![Ribbon](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/Ribbon2.png)  
 
-10. Finally you need to enter your API KEY under SETTINGS.  
+11. Finally you need to enter your API KEY under SETTINGS.  
 ![ApiKey](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/settingsKey.png)  
 
-10. Now installation is ready!   
+12. Now installation is ready!   
 
 ## Upgrade to new version of Excel Plugin
-Download new zip from Github and replace your existing local files.  
+Download new zip from Github and replace your existing local .xll file.  
 Restart Excel and you should have the new version automaticly loaded into excel.  
-
 
 
 

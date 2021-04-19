@@ -23,6 +23,10 @@ You need to know if you have excel version 32bit or 64bit. How to check this is 
 
 
 # Add the .xll file folder to 'Trusted Locations' in Excel.
+You need to tell Excel that the .xll folder is trusted before you install the .xll file.
+
+
+
 1. Excel Options (Alternativ)
 2. Securitycenter (Säkerhetscenter) -> `Settings for securitycenter`
 3. Trusted Locations-> `Add new Location`

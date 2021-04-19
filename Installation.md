@@ -5,9 +5,10 @@ You need to know if you have excel version 32bit or 64bit. How to check this is 
 	1. If you dont have an Api Key you need to apply for one as PRO member of Börsdata.  
 	2. Download Zip file from github and unpack to local folder  
 	3. Check if your Excel is installed as 32bit or 64bit. 
-	4. Install plugin in Excel. (See "Step by Step" below) 
-	5. Enter API Key in Borsdata Excel plugin  
-	6. Done
+        4. Add the folder where you have the .xll file to Trusted Center in Excel. 
+	5. Install plugin in Excel. (See "Step by Step" below) 
+	6. Enter API Key in Borsdata Excel plugin  
+	7. Done
 
 
 # Is my Excel 32bit or 64bit?

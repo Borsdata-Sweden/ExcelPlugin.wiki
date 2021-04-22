@@ -31,12 +31,16 @@ Right click on .xll file and select 'properties'.
 If its Locked - then Excel can not load .xll file.    
 ![Locked](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excelplugin-safe.jpg)
 
+* Try reinstall Excel Plugin to a new folder on your computer.   
+
+
 ## Add the .xll file folder to 'Trusted Locations' in Excel.
 1. Excel Options (Alternativ)
 2. Securitycenter (Säkerhetscenter) -> `Settings for securitycenter`
 3. Trusted Locations-> `Add new Location`
 4. Browse.. -> Select the folder   
-Done 
+5. Done 'Trusted Locations'
+6. Now Try reinstall .xll file with Add-ons menu.
 
 ![Trust Location 1](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted1.png)
 ![Trust Location 2](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted2.png)
@@ -45,7 +49,6 @@ Done
 
 
 
-* Try reinstall Excel Plugin to a new folder on your computer.   
 
 
 

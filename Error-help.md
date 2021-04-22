@@ -31,7 +31,7 @@ Right click on .xll file and select 'properties'.
 If its Locked - then Excel can not load .xll file.    
 ![Locked](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excelplugin-safe.jpg)
 
-* Add the .xll file folder to 'Trusted Locations' in Excel.
+## Add the .xll file folder to 'Trusted Locations' in Excel.
 1. Excel Options (Alternativ)
 2. Securitycenter (Säkerhetscenter) -> `Settings for securitycenter`
 3. Trusted Locations-> `Add new Location`

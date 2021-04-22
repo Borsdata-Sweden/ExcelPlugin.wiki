@@ -38,8 +38,8 @@ If its Locked - then Excel can not load .xll file.
 1. Excel Options (Alternativ)
 2. Securitycenter (Säkerhetscenter) -> `Settings for securitycenter`
 3. Trusted Locations-> `Add new Location`
-4. Browse.. -> Select the folder   
-5. Done 'Trusted Locations'
+4. Browse.. -> Select the folder where you have the .xll files  
+5. **Done**
 6. Now Try reinstall .xll file with Add-ons menu.
 
 ![Trust Location 1](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted1.png)

@@ -31,6 +31,8 @@ Right click on .xll file and select 'properties'.
 If its Locked - then Excel can not load .xll file.    
 ![Locked](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excelplugin-safe.jpg)
 
+* Add the .xll file folder to 'Trusted Locations' in Excel. (See below)
+
 * Try reinstall Excel Plugin to a new folder on your computer.   
 
 

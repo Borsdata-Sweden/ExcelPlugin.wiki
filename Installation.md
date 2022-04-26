@@ -39,7 +39,7 @@ Done
 ![Trust Location 3](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted3.png)   
 
 ## Make sure that Add-ins => Require ApplicationsAdd-ins to be signed by Trusted Publisher is DISABLED.
-- Make sure it's Not Checked.
+- Make sure it's Not Checked.      
 ![Check addin disabled](https://bdresourcesprod.blob.core.windows.net/images/ApiExcelPlugin/trustdisable.png)  
 
 

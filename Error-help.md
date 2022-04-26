@@ -40,6 +40,10 @@ If its Locked - then Excel can not load .xll file.
 * Try reinstall Excel Plugin to a new folder on your computer.   
 
 
+## Make sure that Add-ins => Require ApplicationsAdd-ins to be signed by Trusted Publisher is DISABLED.
+![Check addin disabled](https://bdresourcesprod.blob.core.windows.net/images/ApiExcelPlugin/trustdisable.png)  
+
+
 ## Add the .xll file folder to 'Trusted Locations' in Excel.
 Excel have some security issues with .xll files.     
 This tells excel that the .xll folder is safe to use.  

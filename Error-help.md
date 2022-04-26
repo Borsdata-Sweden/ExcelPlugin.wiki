@@ -90,9 +90,14 @@ This repeted function is a circular reference and you need to fix this.
 =Now() is a versile excel function that always trigger new calulation because of the time changes.  
 Use =Today() function instead to only get Date (without time).
  
-## ERROR => Add-ins have been disabled Or Real-time data servers have been disabled
-- Make sure that Add-ins => Require ApplicationsAdd-ins to be signed by Trusted Publisher is DISABLED.
+## ERROR - Add-ins have been disabled Or Real-time data servers have been disabled
+
 - Check Trusted Location
+
+- Make sure that Add-ins => Require ApplicationsAdd-ins to be signed by Trusted Publisher is DISABLED.   
+Make sure it's Not Checked.      
+![Check addin disabled](https://bdresourcesprod.blob.core.windows.net/images/ApiExcelPlugin/trustdisable.png)  
+
 
 ## How to Uninstall and Completely Remove an Excel Add-in
 https://www.youtube.com/watch?v=5MVbR4pKAbU

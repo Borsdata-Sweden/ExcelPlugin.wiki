@@ -33,6 +33,8 @@ You need to tell Excel that the .xll folder is trusted before you install the .x
 4. Browse.. -> Select the folder   
 Done 
 
+> IMPORTANT! Make sure that Add-ins => Reqire ApplicationsAdd-ins to be signed by Trusted Publisher is DISABLED.
+
 ![Trust Location 1](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted1.png)   
 ![Trust Location 2](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted2.png)   
 ![Trust Location 3](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted3.png)   

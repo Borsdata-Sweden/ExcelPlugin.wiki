@@ -97,5 +97,17 @@ Use =Today() function instead to only get Date (without time).
 ## How to Uninstall and Completely Remove an Excel Add-in
 https://www.youtube.com/watch?v=5MVbR4pKAbU
 
+## If you getting Warning everytime you start Excel that plugin is missing. 
 
+> Warning Advanced!
+
+1. Open *Regedit*
+
+2. Go to latest version of Excel in Registry
+Dator\HKEY_CURRENT_USER\SOFTWARE\Microsoft\Office\(LASTEST VERSION)\Excel\Options
+
+3. Check if there is any Data that points to Borsdata plugin path.
+If there is data then delete this value. (Right click -> delete)
+
+4. Restart Excel
 

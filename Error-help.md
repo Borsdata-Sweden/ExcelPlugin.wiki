@@ -39,6 +39,8 @@ If its Locked - then Excel can not load .xll file.
 
 * Try reinstall Excel Plugin to a new folder on your computer.   
 
+* Try add Excelplugin to a folder Outside **Dropbox** or **OneDrive**.  
+This folders is synced and changed automaticly. This can cause problems. 
 
 ## Make sure that Add-ins => Require ApplicationsAdd-ins to be signed by Trusted Publisher is DISABLED.
 ![Check addin disabled](https://bdresourcesprod.blob.core.windows.net/images/ApiExcelPlugin/trustdisable.png)  

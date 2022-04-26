@@ -88,7 +88,8 @@ Press Ok.
 Download new zip from Github and replace your existing local .xll file.  
 Restart Excel and you should have the new version automaticly loaded into excel.  
 
-
+## How to Uninstall and Completely Remove an Excel Add-in
+https://www.youtube.com/watch?v=5MVbR4pKAbU
 
 
 

@@ -1,5 +1,5 @@
 ## BD_STOCKPRICE_LAST(RemoveRange)
-Return stockprice list of the last added price for all instruments.
+Return stockprice list of the last added price for Nordic instruments.
 
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----

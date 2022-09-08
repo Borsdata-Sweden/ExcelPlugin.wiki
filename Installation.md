@@ -17,7 +17,7 @@ You need to know if you have excel version 32bit or 64bit. How to check this is 
 	2. "About Excel" (3) -> Check if you have 32-bit or 64-bit (4). 
 
 
-![Check bit 32 64](https://borsdata.se/images/ApiExcelPlugin/CheckBitVersion1.png)
+![Check bit version](https://borsdata.se/images/ApiExcelPlugin/CheckBitVersion1.png)
 
 > In Excel 2010 you go to "File"-> "Help" -> Check Version (32-bit or 64-bit)
 
@@ -34,9 +34,9 @@ You need to tell Excel that the .xll folder is trusted before you install the .x
 Done 
 
 
-![Trust Location 1](https://borsdata.se/images/ApiExcelPlugin/excel-trusted1.png)   
-![Trust Location 2](https://borsdata.se/images/ApiExcelPlugin/excel-trusted2.png)   
-![Trust Location 3](https://borsdata.se/images/ApiExcelPlugin/excel-trusted3.png)   
+![Trust Location 1](https://borsdata.se/images/ApiExcelPlugin/excel-trusted1.png?)   
+![Trust Location 2](https://borsdata.se/images/ApiExcelPlugin/excel-trusted2.png?)   
+![Trust Location 3](https://borsdata.se/images/ApiExcelPlugin/excel-trusted3.png?)   
 
 ## Make sure that Add-ins => Require ApplicationsAdd-ins to be signed by Trusted Publisher is DISABLED.
 - Make sure it's Not Checked.      

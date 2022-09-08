@@ -34,7 +34,7 @@ https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Installation#installation-st
 * Check if File OR Folder is Locked or Write protected.   
 Right click on .xll file and select 'properties'.    
 If its Locked - then Excel can not load .xll file.    
-![Locked](https://borsdata.se/images/ApiExcelPlugin/excelplugin-safe.jpg)
+![Locked](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excelplugin-safe.jpg)
 
 
 * Try reinstall Excel Plugin to a new folder on your computer.   
@@ -43,7 +43,7 @@ If its Locked - then Excel can not load .xll file.
 This folders is synced and changed automaticly. This can cause problems. 
 
 ## Make sure that Add-ins => Require ApplicationsAdd-ins to be signed by Trusted Publisher is DISABLED.
-![Check addin disabled](https://borsdata.se/images/ApiExcelPlugin/trustdisable.png)  
+![Check addin disabled](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/trustdisable.png)  
 
 
 ## Add the .xll file folder to 'Trusted Locations' in Excel.
@@ -57,9 +57,9 @@ This tells excel that the .xll folder is safe to use.
 5. **Done**
 6. Now Try reinstall .xll file with Add-ons menu.
 
-![Trust Location 1](https://borsdata.se/images/ApiExcelPlugin/excel-trusted1.png)
-![Trust Location 2](https://borsdata.se/images/ApiExcelPlugin/excel-trusted2.png)
-![Trust Location 3](https://borsdata.se/images/ApiExcelPlugin/excel-trusted3.png)
+![Trust Location 1](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted1.png)
+![Trust Location 2](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted2.png)
+![Trust Location 3](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/excel-trusted3.png)
 
 
 

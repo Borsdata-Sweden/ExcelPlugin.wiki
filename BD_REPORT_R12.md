@@ -32,3 +32,4 @@ Same calls as Nordic
 ```
 =BD_REPORT_R12(10214)
 ```
+Return table of all reports for APPLE

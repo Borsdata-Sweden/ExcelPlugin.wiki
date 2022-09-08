@@ -26,3 +26,10 @@ Note: Standing is skipped and uses default value 0.
 =BD_REPORT_YEAR(3;1;5)
 ```
 Return Standing table of last 5 reports for ABB. 
+
+### Sample Global
+Same calls as Nordic
+```
+=BD_REPORT_YEAR(10214)
+```
+Return table of all reports for APPLE

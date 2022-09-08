@@ -1,4 +1,4 @@
-![excel buttons](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/buttons3.png)
+![excel buttons](https://borsdata.se/images/ApiExcelPlugin/buttons3.png)
 
 # 1. Refresh Sheet
 This button calls Api and reload all data on the active Spreadsheet.  
@@ -20,7 +20,7 @@ This is only a extra button to easily reload data in all Pivot Tables.
 
 # 4. Settings menu
 
-![Settings](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/Settings1.png)
+![Settings](https://borsdata.se/images/ApiExcelPlugin/Settings1.png)
 
 ## Api Key
 Here you enter your Börsdata API KEY.

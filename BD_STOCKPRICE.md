@@ -12,7 +12,7 @@ RemoveRange|clear old data|no|string range|"A2:C100"
 
 [RemoveRange](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/RemoveRange)
 
-## Samples
+## Samples Nordic
 ```
 =BD_STOCKPRICE(97)  
 ```
@@ -28,6 +28,13 @@ Cell reference.
 B1 is the number of instrument. 
 A1 and A2 is date. 
 
+## Samples Global
+```
+=BD_STOCKPRICE(10214)  
+```
+Return Apple
+
+## Get Today date
 ```
 =BD_STOCKPRICE(B1;A1;IDAG())
 ```

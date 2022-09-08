@@ -25,7 +25,8 @@ Note: Standing is skipped. Uses default value.
 ```
 Return Standing table of last 5 reports for ABB. 
 
-### Sample Global (Same calls as Nordic)
+### Sample Global 
+Same calls as Nordic
 ```
 =BD_REPORT_QUARTER(10214)
 ```

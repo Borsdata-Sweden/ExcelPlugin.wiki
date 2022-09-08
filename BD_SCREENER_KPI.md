@@ -1,6 +1,7 @@
 ## BD_SCREENER_KPI(KpiId; CalcGroup; Calc; Standing; RemoveRange)
 
-Borsdata Screener return one kpi value for all instruments.  The Kpi Value is calculated with the lastest report and stockprice data.
+Borsdata Screener return one kpi value for Nordic instruments.  
+The Kpi Value is calculated with the lastest report and stockprice data.
 
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----

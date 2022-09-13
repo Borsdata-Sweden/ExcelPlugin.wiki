@@ -10,7 +10,7 @@ Fixed|Return Fixed number of history data.|no|number|1 to 100
 RemoveRange|clear old data|no|string range|"A2:C100"
 
 [RemoveRange](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/RemoveRange)
-### Sample
+### Sample Nordic
 ```
 =BD_REPORT_YEAR(3)
 ```

@@ -23,6 +23,12 @@ https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Installation#is-my-excel-32b
 * Try install the latest .Net version. Excel Plugin need .Net to work.          
 https://dotnet.microsoft.com/download/dotnet-framework 
 
+
+* Double check filepath to .xll file.
+Do you have correct file selected in excel?   
+![filepath](https://bdresourcesprod.blob.core.windows.net/images/ApiExcelPlugin/filepath.png)
+
+
 ## Excel Plugin worked and then stopped working?
 Excel have some security issues with .xll files.   
 Excel can unload or block .xll files if excel decide its not safe.  

@@ -4,9 +4,11 @@ Here is some common errors we found using the Excel Plugin.
 Please check [Latest Logfile](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Excel-Buttons) (link in Settingsmenu) to find more details about error.   
 
 ## Microsoft security changes (Sinces March 2023)  
-MS now always block all xll files to prevent malwares.      
-You need to open the file property and unblock after download new versions.    
-https://support.microsoft.com/sv-se/topic/excel-blockerar-inte-betrodda-xll-till%C3%A4gg-som-standard-1e3752e2-1177-4444-a807-7b700266a6fb
+MS now always block all xll files to prevent malwares.       
+You need to open the file property and unblock after download new versions.      
+https://support.microsoft.com/sv-se/topic/excel-blockerar-inte-betrodda-xll-till%C3%A4gg-som-standard-1e3752e2-1177-4444-a807-7b700266a6fb   
+![blocked file](https://bdresourcesprod.blob.core.windows.net/images/ApiExcelPlugin/blocked.jpg)  
+
 
 
 ## Excel Plugin installation error

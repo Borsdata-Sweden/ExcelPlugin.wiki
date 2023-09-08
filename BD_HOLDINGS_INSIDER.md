@@ -1,5 +1,5 @@
 
-## BD_HOLDINGS_INSIDER(InstId; Language; RemoveRange)
+## BD_HOLDINGS_INSIDER(InstId; RemoveRange)
 
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----

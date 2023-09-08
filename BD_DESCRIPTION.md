@@ -1,5 +1,5 @@
 
-## BD_DESCRIPTION(InstId; OverrideLang; RemoveRange)
+## BD_DESCRIPTION(InstId; Language; RemoveRange)
 
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----

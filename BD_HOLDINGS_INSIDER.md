@@ -1,5 +1,6 @@
 
 ## BD_HOLDINGS_INSIDER(InstId; RemoveRange)
+> Only Pro+ members
 
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----

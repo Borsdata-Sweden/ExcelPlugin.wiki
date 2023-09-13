@@ -1,5 +1,5 @@
 
-## BD_HOLDINGS_INSIDER(InstId; RemoveRange)
+## BD_HOLDINGS_BUYBACK(InstId; RemoveRange)
 
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----

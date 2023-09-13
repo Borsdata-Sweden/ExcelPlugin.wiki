@@ -1,5 +1,6 @@
 
 ## BD_HOLDINGS_SHORTS(RemoveRange)
+> Only Pro+ members
 
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----

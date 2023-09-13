@@ -1,7 +1,8 @@
 
 ## BD_HOLDINGS_BUYBACK(InstId; RemoveRange)
 
-> Only Pro+ members
+> Only Pro+ members    
+> Only Nordic instruments
 
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----

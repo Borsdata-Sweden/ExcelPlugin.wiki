@@ -6,6 +6,7 @@
 ## Functions 
 
 [`BD_INSTRUMENTS()`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_INSTRUMENTS)  
+[`BD_DESCRIPTION(InstId)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_DESCRIPTION)   
 [`BD_INSTRUMENT_SEARCH()`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_INSTRUMENT_SEARCH)  
 [`BD_KPI_SUMMARY(InstId; ReportType; Fixed)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_KPI_SUMMARY)  
 [`BD_STOCKPRICE(InstId; StartDate; EndDate)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_STOCKPRICE)  
@@ -18,3 +19,9 @@
 [`BD_SCREENER_KPI(KpiId; CalcGroup; Calc; Standing)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_SCREENER_KPI)  
 
 
+[`BD_REPORT_CALENDAR(InstId)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_REPORT_CALENDAR)   
+[`BD_DIVIDEND_CALENDAR(InstId)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_DIVIDEND_CALENDAR)   
+
+[`BD_HOLDINGS_INSIDER(InstId)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_HOLDINGS_INSIDER)   
+[`BD_HOLDINGS_SHORTS()`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_HOLDINGS_SHORTS)   
+[`BD_HOLDINGS_BUYBACK(InstId)`](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_HOLDINGS_BUYBACK)    

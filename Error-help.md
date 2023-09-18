@@ -130,8 +130,8 @@ https://www.youtube.com/watch?v=5MVbR4pKAbU
 1. Open *Regedit*
 
 2. Go to latest version of Excel in Registry
-Dator\HKEY_CURRENT_USER\SOFTWARE\Microsoft\Office\(LASTEST VERSION)\Excel\Options
-Dator\HKEY_CURRENT_USER\SOFTWARE\Microsoft\Office\(LASTEST VERSION)\Excel\Add-in Manager
+- Dator\HKEY_CURRENT_USER\SOFTWARE\Microsoft\Office\(LASTEST VERSION)\Excel\Options     
+- Dator\HKEY_CURRENT_USER\SOFTWARE\Microsoft\Office\(LASTEST VERSION)\Excel\Add-in Manager      
 
 3. Check if there is any Data that points to Borsdata plugin path.
 If there is data then delete this value. (Right click -> delete)

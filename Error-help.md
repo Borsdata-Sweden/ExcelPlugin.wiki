@@ -103,7 +103,14 @@ This repeted function is a circular reference and you need to fix this.
 ## Now() hangs Excel?
 =Now() is a versile excel function that always trigger new calulation because of the time changes.  
 Use =Today() function instead to only get Date (without time).
+
+NEVER use =NOW() inside the =BD_ function.  Always reference from ouside cell.  
+
+Not working = BD_STOCKPRICE(97;NOW()-10;NOW())   
+Working = BD_STOCKPRICE(97;B1;B2)   
+Move =NOW() formula to B1 and B2        
  
+
 ## ERROR - Add-ins have been disabled Or Real-time data servers have been disabled
 
 - Check Trusted Location

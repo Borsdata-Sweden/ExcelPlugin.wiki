@@ -6,7 +6,9 @@ Follow this list with details in "Step by Step" below.
 
 1. If you dont have an Api Key you need to apply for one as PRO member of Börsdata.  
 2. Download Zip file from github and unpack to local folder.     
-   * Important to UNZIP to local folder. Using xll file inside the Zip file will not work!     
+   * Important to UNZIP to local folder. Using xll file inside the Zip file will not work!    
+    * Dont Save the files in OneDrive or Dropbox. Please Save to a local folder.
+ 
 3. Unblock the Security check in file Properties.   
 4. Check if your Excel is installed as 32bit or 64bit.  
 5. Install plugin in Excel. (See "Step by Step" below)    
@@ -78,7 +80,9 @@ Right click on the file and select properties. Unblock the file.
 ![Addins Go](https://bdresourcesprod.blob.core.windows.net/images/ApiExcelPlugin/AddinsGo.png?)  
 7. Browse...   
 ![Addin Browse](https://bdresourcesprod.blob.core.windows.net/images/ApiExcelPlugin/AddinBrowse.png?)  
-8. Open the folder where you unzipped the Borsdata excel plugin. (See point 2)   
+8. Open the folder where you unzipped the Borsdata excel plugin. (See point 2)    
+> Important! Dont save the .xll files in your OneDrive or Dropbox. Please Save files localy.    
+
 ![Select file](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/SelectFile.png?)    
 There is two files in the folder. Select the file that match you Excel version.  
 32bit => BorsdataExcelPlugin-packed  

@@ -4,10 +4,13 @@ Here is some common errors we found using the Excel Plugin.
 Please check [Latest Logfile](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Excel-Buttons) (link in Settingsmenu) to find more details about error.   
 
 
-## OneDrive and Dropbox folders
+## OneDrive and Dropbox folders - Plugin Stops working or Excel Crashes
 Some users report that plugin stops working in OneDrive and Dropbox folder.  
-Please move .xll files to a local folder outside OneDrive and Dropbox. 
+Also that Excel Crashes when calling functions.   
+
+Please move .xll files to a local folder outside OneDrive or Dropbox. 
 You need to restart excel and install plugin again.  
+
 
 ## Microsoft security changes (Sinces March 2023)  
 MS now always block all xll files to prevent malwares.       

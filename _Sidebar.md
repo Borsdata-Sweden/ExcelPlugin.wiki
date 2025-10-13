@@ -1,7 +1,7 @@
 [Home](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki)  
 [Installation](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Installation)    
 [=BD_INSTRUMENTS()](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_INSTRUMENTS)  
-[=BD_DESCRIPTION(InstId)](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_INSTRUMENT_DESCRIPTION)   
+[=BD_INSTRUMENT_DESCRIPTION(InstId)](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_INSTRUMENT_DESCRIPTION)   
 [=BD_INSTRUMENTS_GLOBAL()](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_INSTRUMENTS_GLOBAL)
 [=BD_INSTRUMENTSEARCH()](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_INSTRUMENT_SEARCH)  
 [=BD_KPI_SUMMARY()](https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/BD_KPI_SUMMARY)  

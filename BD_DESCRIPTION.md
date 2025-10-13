@@ -1,5 +1,5 @@
 
-## BD_DESCRIPTION(InstId; Language; RemoveRange)
+## BD_INSTRUMENT_DESCRIPTION(InstId; Language; RemoveRange)
 
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----
@@ -18,18 +18,18 @@ You can force language by passing 0=swedish, 1=english
 
 ## Sample Nordic
 ```
-=BD_DESCRIPTION(24)
+=BD_INSTRUMENT_DESCRIPTION(24)
 ```
 Return Axfood description. Language from settings.
 
 ```
-=BD_DESCRIPTION(24;1)
+=BD_INSTRUMENT_DESCRIPTION(24;1)
 ```
 Always return Axfood description in English.
 
 ### Sample Global (Pro+)
 Same calls as Nordic
 ```
-=BD_DESCRIPTION(10214)
+=BD_INSTRUMENT_DESCRIPTION(10214)
 ```
 Return for Apple

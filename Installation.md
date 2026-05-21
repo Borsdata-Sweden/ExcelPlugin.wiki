@@ -1,6 +1,8 @@
 # Get Started 
 Borsdata Excel Plugin is a file you need to manualy install into Excel.  
 You need to know if you have excel version 32bit or 64bit. How to check this is shown below.  
+
+[Installation Movie](https://youtu.be/Mt_mo4VXoFI)   
  
 Follow this list with details in "Step by Step" below.
 

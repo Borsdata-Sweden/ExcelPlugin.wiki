@@ -6,17 +6,22 @@ You need to know if you have excel version 32bit or 64bit. How to check this is 
  
 Follow this list with details in "Step by Step" below.
 
-1. If you dont have an Api Key you need to apply for one as PRO member of Börsdata.  
+1. If you dont have an Api Key you need to apply for one in MyPage on Börsdata. Pro and Pro+.
+  * Excel Plugin needs Pro membership.
+  * REST API needs Pro+ membership.   
+
 2. Download Zip file from github and unpack to local folder.     
    * Important to UNZIP to local folder. Using xll file inside the Zip file will not work!    
-    * Dont Save the files in OneDrive or Dropbox. Please Save to a local folder.
+    * Dont Save the files in **OneDrive or Dropbox.** Please Save to a local folder.
  
 3. Unblock the Security check in file Properties.   
 4. Check if your Excel is installed as 32bit or 64bit.  
 5. Install plugin in Excel. (See "Step by Step" below)    
-    5.1. Important! Add the folder where you have the .xll file to 'Trusted Locations' in Excel.  (See "Step by Step" below) 
+    * Important! Add the folder where you have the .xll file to 'Trusted Locations' in Excel.  (See "Step by Step" below) 
 6. Enter API Key in Borsdata Excel plugin  
 7. Done
+
+
 
 
 # Is my Excel 32bit or 64bit?
@@ -110,5 +115,7 @@ Restart Excel and you should have the new version automaticly loaded into excel.
 https://www.youtube.com/watch?v=5MVbR4pKAbU
 
 
-
+## If Any problem
+Please check the Error page.
+https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Error-help
 

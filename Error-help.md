@@ -37,6 +37,13 @@ https://dotnet.microsoft.com/download/dotnet-framework
 Do you have correct file selected in excel?   
 ![filepath](https://bdresourcesprod.blob.core.windows.net/images/ApiExcelPlugin/filepath.png)
 
+## Plugin give Error when press Settings?
+
+<img width="1252" height="318" alt="image" src="https://github.com/user-attachments/assets/a2cfd067-b9b4-40cf-bf35-9a4e4fe26f9c" />  
+
+Make sure that Add-ins => Require ApplicationsAdd-ins to be signed by Trusted Publisher is DISABLED.  
+https://github.com/Borsdata-Sweden/ExcelPlugin/wiki/Installation#make-sure-that-add-ins--require-applicationsadd-ins-to-be-signed-by-trusted-publisher-is-disabled
+
 
 ## Excel Plugin worked and then stopped working?
 Excel have some security issues with .xll files.   
@@ -63,8 +70,6 @@ If its Locked - then Excel can not load .xll file.
 * Try add Excelplugin to a folder Outside **Dropbox** or **OneDrive**.  
 This folders is synced and changed automaticly. This can cause problems. 
 
-## Make sure that Add-ins => Require ApplicationsAdd-ins to be signed by Trusted Publisher is DISABLED.
-![Check addin disabled](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/trustdisable.png)  
 
 
 ## Add the .xll file folder to 'Trusted Locations' in Excel.
